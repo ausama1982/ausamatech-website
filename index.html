@@ -123,6 +123,7 @@ aboutH:'كل خبر يبدأ من مصدره',a1:'نتابع يوميًا 100 م
 document.querySelectorAll('[data-t]').forEach(e=>T.en[e.dataset.t]??=e.textContent);
 // Newest first. Every story must have at least one original source.
 // id: ASCII letters, digits, hyphens; the story's web link is this page's URL + #id.
+// at: optional release time with offset, e.g. at:'2027-01-03T10:40+03:00'; the story stays hidden until then.
 // via: optional [name,url] news article. fb: optional URL of the matching AusamaTech Facebook post.
 const S=[
 {
@@ -411,7 +412,7 @@ src:[['Guardio Labs report','https://guard.io/labs/softseal---microsoft-365-flaw
 en:['Patch IIS now: attackers are using a new flaw','Microsoft released an emergency update for CVE-2026-105519 in Internet Information Services. It affects some sites that use ASP.NET Forms authentication, and attacks have already been seen.','Update internet-facing servers first. If you suspect an attack, check whether your ASP.NET machine keys were exposed.'],
 ar:['حدّثوا خوادم IIS الآن: ثغرة جديدة قيد الاستغلال','أصدرت مايكروسوفت تحديثًا طارئًا للثغرة CVE-2026-105519 في خدمة IIS. تؤثر الثغرة في بعض المواقع التي تستخدم مصادقة النماذج في ASP.NET، وقد رُصدت هجمات فعلية.','ابدؤوا بالخوادم المتصلة بالإنترنت. وإذا اشتبهتم في هجوم، فتحققوا من عدم تسرّب مفاتيح ASP.NET لديكم.'],
 src:[['Microsoft advisory','https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519'],['Microsoft customer guidance','https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519']],via:['The Hacker News','https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html']}
-];
+].filter(s=>!s.at||Date.now()>=Date.parse(s.at));
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 let lang='en',topic='all';
 try{lang=localStorage.getItem('brief-lang')==='ar'?'ar':'en'}catch{}
