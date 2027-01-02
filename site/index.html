@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AusamaTech</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='28' fill='%230b5d63'/%3E%3Cpath d='M30 94 L60 30 L90 94' fill='none' stroke='%23fff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='43' y1='72' x2='77' y2='72' stroke='%238ccbc8' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='43' cy='72' r='6' fill='%238ccbc8'/%3E%3Ccircle cx='77' cy='72' r='6' fill='%238ccbc8'/%3E%3Ccircle cx='60' cy='27' r='11' fill='%230b5d63' stroke='%23fff' stroke-width='6'/%3E%3C/svg%3E">
+<meta name="claude:search" content="AusamaTech is a bilingual English and Arabic technology news website. Visitors read short stories on AI, security, cloud, FinTech, enterprise IT and technology for NGOs and the UN, filter by topic, search, and open the original source and matching Facebook post behind each one. White pages with a deep teal lead story and a large padlock illustration. Also called a tech news blog, news digest or microsite.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Inter:wght@400;500;600&family=Libre+Caslon+Text&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#eef3f3);--soft:light-dark(#50595c,#a9b6b8);--rule:light-dark(#d3d9da,#2c383b);--teal:light-dark(#0b5d63,#7fcfd0);--field:light-dark(#0b5d63,#0a474c);--head:"Libre Caslon Text",Georgia,serif;--body:Inter,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[lang=ar]{--head:"IBM Plex Sans Arabic",Tahoma,sans-serif;--body:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
+:root[lang=ar] body{font-size:17px;line-height:1.8}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+:root[lang=ar] :is(h1,h2,h3){font-weight:700;line-height:1.4}
+p{margin:0}a{color:var(--teal)}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top .in{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding-block:12px}
+.name{font:400 25px/1.2 var(--head);color:var(--ink);text-decoration:none;margin-inline-end:auto;display:flex;align-items:center;gap:12px}.name .mark{width:46px;height:46px;flex:none;display:block}.name .tech{color:var(--teal)}.name small{display:block;font:14px/1.4 var(--body);color:var(--soft)}
+:root[lang=ar] .name{font-weight:700}
+.top nav{display:flex;gap:22px}.top nav a{color:var(--ink);text-decoration:none;padding-block:10px}.top nav a:hover{text-decoration:underline}
+#lang{min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:4px;background:none;cursor:pointer;font-family:"IBM Plex Sans Arabic",Inter,sans-serif}
+@media(max-width:560px){.top nav{order:3;width:100%}}
+</style>
+<header class="top"><div class="in">
+<a class="name" href="#top"><svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#0b5d63"/><path d="M30 94 L60 30 L90 94" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><line x1="43" y1="72" x2="77" y2="72" stroke="#8ccbc8" stroke-width="6" stroke-linecap="round"/><circle cx="43" cy="72" r="6" fill="#8ccbc8"/><circle cx="77" cy="72" r="6" fill="#8ccbc8"/><circle cx="60" cy="27" r="11" fill="#0b5d63" stroke="#fff" stroke-width="6"/></svg><span><span data-t="name">AusamaTech</span><small data-t="slogan">Every story starts at the source</small></span></a>
+<nav aria-label="Main"><a href="#stories" data-t="navStories">Stories</a><a href="#about" data-t="navAbout">How it works</a></nav>
+<button id="lang" type="button" lang="ar">العربية</button>
+</div></header>
+<main id="top">
+<style>
+.lead{background:var(--field);color:#fff}
+.lead .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(32px,5vw,64px)}
+.lead h1{font-size:clamp(32px,4.6vw,52px);line-height:1.08;margin-block:10px 18px}
+:root[lang=ar] .lead h1{font-size:clamp(29px,4vw,46px);line-height:1.35}
+.lead p{max-width:60ch}.lead p+p{margin-top:12px}.lead .meta{color:#c5e4e2}
+.lead a{color:#fff}.lead .src{border-color:#ffffff55}.lead .src b{color:#c5e4e2}
+.lead svg{width:100%;height:auto;display:block}
+.src{margin-top:18px;padding-top:12px;border-top:1px solid var(--rule);display:grid;gap:2px;font-size:15px}
+.src b{font-weight:500;color:var(--soft)}.src a{padding-block:6px;font-weight:500;overflow-wrap:anywhere}
+.meta{font-size:15px;color:var(--soft)}
+@media(max-width:700px){.lead .in{grid-template-columns:minmax(0,1fr)}.lead svg{max-width:300px;margin:auto;order:-1}}
+</style>
+<section class="lead" id="lead"><div class="in"><div id="leadText"></div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Padlock in front of a lattice of points">
+<defs><pattern id="lat" width="40" height="34" patternUnits="userSpaceOnUse" patternTransform="skewX(-18) rotate(-6)"><path d="M0 17H40M20 0V34" stroke="#3f8f92" stroke-width="1.5"/><circle cx="20" cy="17" r="5" fill="#8ccbc8"/></pattern>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cfe9e6"/></linearGradient>
+<clipPath id="bc"><rect x="88" y="176" width="224" height="180" rx="22"/></clipPath></defs>
+<circle cx="200" cy="200" r="196" fill="url(#lat)"/>
+<ellipse cx="212" cy="364" rx="136" ry="16" fill="#06383c"/>
+<path d="M132 190V132a68 68 0 0 1 136 0v58" fill="none" stroke="#83bfbd" stroke-width="34"/>
+<path d="M126 190V132a74 74 0 0 1 74-74" fill="none" stroke="#e4f5f3" stroke-width="10"/>
+<rect x="88" y="176" width="224" height="180" rx="22" fill="url(#bd)"/>
+<g clip-path="url(#bc)"><path d="M262 170h60v200H88v-30h130q44 0 44-44z" fill="#a5d2cf"/></g>
+<path d="M200 234a22 22 0 0 1 12 40l8 42h-40l8-42a22 22 0 0 1 12-40z" fill="#0b4a4f"/>
+</svg></div></section>
+<style>
+.list{padding-block:clamp(32px,5vw,60px)}
+.bar{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end;margin-bottom:26px}
+.bar h2{font-size:32px;flex:1 1 220px}
+#topics{display:flex;flex-wrap:wrap;gap:8px}
+#topics button{min-height:44px;padding:0 16px;border:1px solid var(--rule);border-radius:4px;background:none;cursor:pointer}
+.more{display:block;margin:28px auto 0;min-height:44px;padding:0 22px;border:1px solid var(--rule);border-radius:4px;background:none;font:inherit;cursor:pointer}.more:hover{border-color:var(--field)}
+#topics button[aria-pressed=true]{background:var(--field);border-color:var(--field);color:#fff}
+#q{min-height:44px;width:230px;max-width:100%;padding:0 12px;border:1px solid var(--soft);border-radius:4px;background:var(--bg);font-size:16px}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 40px}
+#cards article{display:flex;flex-direction:column;border-top:2px solid var(--ink);padding-top:14px}
+#cards h3{font-size:24px;margin-block:8px 12px}#cards p+p{margin-top:10px}#cards .src{margin-top:auto}
+#cards article>div:not(.src){padding-bottom:18px}
+.vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+</style>
+<section class="list in" id="stories">
+<div class="bar"><h2 data-t="latest">Latest stories</h2><div id="topics" role="group" aria-label="Topics"></div>
+<label><span class="vh" data-t="search">Search stories</span><input id="q" type="search" autocomplete="off"></label></div>
+<div id="cards" aria-live="polite"></div>
+<button type="button" id="more" class="more" hidden><span data-t="older">Show older stories</span></button>
+<p id="none" hidden data-t="none">No stories match. Try another word or topic.</p>
+</section>
+<style>
+.about{background:light-dark(#e2f0ef,#122225)}
+.about .in{padding-block:clamp(32px,5vw,60px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 56px}
+.about h2{font-size:32px}.about ol{margin:0;padding-inline-start:1.3em;display:grid;gap:10px}
+.foot{background:light-dark(#0b5d63,#0a2f32);color:#fff;margin-top:0}
+.foot a{color:#fff;text-decoration:none}.foot a:hover{text-decoration:underline}
+.foot .fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,1.2fr);gap:32px 56px;padding-block:clamp(36px,5vw,56px)}
+.foot h3{font:600 13px/1.4 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#8ccbc8;margin:0 0 14px}
+:root[lang=ar] .foot h3{letter-spacing:0;font-size:15px;text-transform:none}
+.fname{display:flex;align-items:center;gap:12px;font:400 26px/1.2 var(--head);margin-bottom:14px}.fname svg{width:48px;height:48px;flex:none}.fname small{display:block;font:14px/1.4 var(--body);color:#c5e4e2}
+.foot p{color:#dceeed;max-width:46ch;font-size:15px}
+.foot nav{display:grid;gap:8px;align-content:start;font-size:15px}
+.fbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.fbtn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 12px;border:1px solid #ffffff55;border-radius:8px;font-weight:500;font-size:15px;background:#ffffff12;transition:background .15s,border-color .15s}
+.fbtn:hover{background:#ffffff26;border-color:#fff;text-decoration:none!important}.fbtn svg{width:22px;height:22px;flex:none}
+.fbar{border-top:1px solid #ffffff2e}.fbar .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-block:16px;font-size:14px;color:#c5e4e2}
+@media(max-width:820px){.foot .fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fbrand{grid-column:1/-1}}
+@media(max-width:520px){.foot .fgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about" id="about"><div class="in"><div><h2 data-t="aboutH">Every story starts at the source</h2></div>
+<ol><li data-t="a1">We follow 100 trusted news sources and the official announcements of technology companies and organizations every day, covering technology, AI, security, cloud, FinTech, and IT at NGOs and the UN.</li><li data-t="a2">We find the original announcement, advisory or report behind the news.</li><li data-t="a3">We write a short summary in English and Arabic, and a person approves it.</li><li data-t="a4">We link to the original, so you can check every detail yourself.</li></ol></div></section>
+</main>
+<footer class="foot"><div class="in fgrid">
+<div class="fbrand"><a class="fname" href="#top"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#fff"/><path d="M30 94 L60 30 L90 94" fill="none" stroke="#0b5d63" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><line x1="43" y1="72" x2="77" y2="72" stroke="#3f8f92" stroke-width="6" stroke-linecap="round"/><circle cx="43" cy="72" r="6" fill="#3f8f92"/><circle cx="77" cy="72" r="6" fill="#3f8f92"/><circle cx="60" cy="27" r="11" fill="#fff" stroke="#0b5d63" stroke-width="6"/></svg><span>AusamaTech<small data-t="slogan">Every story starts at the source</small></span></a>
+<p data-t="fDesc">Daily technology news for IT professionals, in English and Arabic: AI, cybersecurity, cloud, FinTech, and technology for NGOs and the UN. Every story links to its original source.</p></div>
+<nav aria-label="Footer"><h3 data-t="fExplore">Explore</h3><a href="#stories" data-t="navStories">Stories</a><a href="#about" data-t="navAbout">How it works</a><a href="https://www.ausamatech.com" dir="ltr">www.ausamatech.com</a></nav>
+<div><h3 data-t="fFollow">Follow AusamaTech</h3><p data-t="fFollowP">Get every story in your feed on Facebook and LinkedIn.</p>
+<div class="fbtns"><a class="fbtn" href="https://www.facebook.com/ausamatech" target="_blank" rel="noopener" aria-label="AusamaTech on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M13.4 19.5v-6.1h2.1l.3-2.5h-2.4V9.4c0-.7.2-1.2 1.2-1.2h1.3V6c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.2-3.2 3.3v1.8H8.7v2.5h2.1v6.1z" fill="#0b5d63"/></svg><span data-t="fFb">Facebook</span></a><a class="fbtn" href="https://www.linkedin.com/company/ausamatech" target="_blank" rel="noopener" aria-label="AusamaTech on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#fff"/><path d="M7.2 9.6v8.2H4.6V9.6zM5.9 5.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm3.6 4.1H12v1.1c.4-.7 1.3-1.3 2.6-1.3 2.7 0 3.2 1.8 3.2 4.1v4.3h-2.6v-3.8c0-.9 0-2.1-1.3-2.1s-1.5 1-1.5 2v3.9H9.5z" fill="#0b5d63"/></svg><span data-t="fLi">LinkedIn</span></a></div></div>
+</div>
+<div class="fbar"><div class="in"><span>© 2026 AusamaTech</span></div></div></footer>
+<script type="application/json" id="data-texts"><!--TEXTS--></script>
+<script type="application/json" id="data-stories"><!--STORIES--></script>
+<script type="application/json" id="data-archive"><!--ARCHIVE--></script>
+<script>
+{
+const T=JSON.parse(document.getElementById('data-texts').textContent);
+document.querySelectorAll('[data-t]').forEach(e=>T.en[e.dataset.t]??=e.textContent);
+// Stories come from data/stories/*.json (built in by build.mjs). Older stories load on demand from /archive/.
+const live=s=>!s.at||Date.now()>=Date.parse(s.at);
+let S=JSON.parse(document.getElementById('data-stories').textContent).filter(live);
+const more=JSON.parse(document.getElementById('data-archive').textContent);
+async function older(){const m=more.shift();if(!m)return false;try{const r=await fetch('/archive/'+m.m+'.json');if(r.ok){const have=new Set(S.map(s=>s.id));S=S.concat((await r.json()).filter(s=>live(s)&&!have.has(s.id)))}}catch{}return true}
+async function olderAll(){while(more.length)await older()}
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let lang='en',topic='all';
+try{lang=localStorage.getItem('brief-lang')==='ar'?'ar':'en'}catch{}
+const day=d=>new Date(d+'T12:00').toLocaleDateString(lang==='ar'?'ar-SY-u-nu-latn':'en-GB',{day:'numeric',month:'long',year:'numeric'});
+const link=([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener"><bdi>${esc(n)}</bdi></a>`;
+const story=(s,h)=>{const t=T[lang],[a,b,c]=s[lang];return `<div><span class="meta">${t[s.topic]} · ${day(s.date)}</span><${h}>${esc(a)}</${h}><p>${esc(b)}</p><p>${esc(c)}</p></div><div class="src"><b>${t.src}</b>${s.src.map(link).join('')}${s.via?`<span><b>${t.via}</b> ${link(s.via)}</span>`:''}${s.fb?`<span><b>${t.fb}</b> ${link(['AusamaTech',s.fb])}</span>`:''}</div>`};
+function draw(){
+  const t=T[lang],q=$('q').value.trim().toLowerCase(),home=topic==='all'&&!q;
+  document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);
+  $('lang').textContent=lang==='ar'?'English':'العربية';$('lang').lang=lang==='ar'?'en':'ar';$('q').placeholder=t.search;
+  $('topics').innerHTML=['all','ai','security','it','cloud','fintech','ngo'].filter(k=>k==='all'||S.some(s=>s.topic===k)).map(k=>`<button type="button" id="topic-${k}" data-k="${k}" aria-pressed="${k===topic}">${t[k]}</button>`).join('');
+  $('lead').hidden=!home;$('leadText').innerHTML=story(S[0],'h1');$('lead').dataset.id=S[0].id;
+  const hit=home?S.slice(1):S.filter(s=>(topic==='all'||s.topic===topic)&&[...s.en,...s.ar,...s.src.flat()].join(' ').toLowerCase().includes(q));
+  $('cards').innerHTML=hit.map(s=>`<article id="${s.id}">${story(s,'h3')}</article>`).join('');$('none').hidden=!!hit.length;$('more').hidden=!more.length||!!q;
+}
+$('lang').onclick=()=>{lang=lang==='ar'?'en':'ar';try{localStorage.setItem('brief-lang',lang)}catch{}draw()};
+$('topics').onclick=e=>{const k=e.target.dataset.k;if(k){topic=k;draw();$('topic-'+k).focus()}};
+$('q').oninput=async()=>{draw();if($('q').value.trim()&&more.length){await olderAll();draw()}};
+$('more').onclick=async()=>{await older();draw()};
+addEventListener('claude:export',e=>e.detail.setRows('#cards',S.map(s=>({Date:s.date,English:s.en.join(' '),Arabic:s.ar.join(' '),Sources:s.src.map(x=>x[1]).join(' ')}))));
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({topic,q:$('q').value}));
+const start=d=>{topic=d?.topic||'all';$('q').value=d?.q||'';draw()};
+hot?.ready?hot.ready(start):start(hot?.data);
+const go=async()=>{const h=decodeURIComponent(location.hash.slice(1));if(!h)return;while(!S.some(s=>s.id===h)&&more.length)await older();if(!S.some(s=>s.id===h))return;topic='all';$('q').value='';draw();(document.getElementById(h)||$('lead')).scrollIntoView()};
+addEventListener('hashchange',go);setTimeout(go,0);
+}
+</script>
+<script>
+// Cookie-free visit statistics for the AusamaTech dashboard: no cookies, no IP addresses stored, nothing sent to other companies.
+(()=>{try{
+if(navigator.webdriver||!navigator.sendBeacon)return;
+const send=d=>navigator.sendBeacon('/api/hit',new Blob([JSON.stringify(d)],{type:'application/json'}));
+const id=()=>decodeURIComponent(location.hash.slice(1)).slice(0,80),lang=()=>document.documentElement.lang;
+const host=u=>{try{return new URL(u).hostname}catch{return''}};
+send({t:'view',id:id(),ref:document.referrer?host(document.referrer):'',lang:lang()});
+addEventListener('hashchange',()=>{if(id())send({t:'story',id:id(),lang:lang()})});
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="http"]');if(!a)return;const c=a.closest('article,#lead');send({t:'click',id:c?(c.dataset.id||c.id):'',to:host(a.href),lang:lang()})},true);
+const v={},ob=(type,f,o)=>{try{new PerformanceObserver(l=>f(l.getEntries())).observe({type,buffered:true,...o})}catch{}};
+ob('largest-contentful-paint',e=>{const x=e[e.length-1];if(x)v.lcp=Math.round(x.startTime)});
+let cls=0;ob('layout-shift',e=>{for(const x of e)if(!x.hadRecentInput)cls+=x.value;v.cls=Math.round(cls*1000)/1000});
+ob('event',e=>{for(const x of e)if(!v.inp||x.duration>v.inp)v.inp=Math.round(x.duration)},{durationThreshold:16});
+let done=false;addEventListener('visibilitychange',()=>{if(document.visibilityState!=='hidden'||done)return;done=true;const n=performance.getEntriesByType('navigation')[0];if(n)v.ttfb=Math.round(n.responseStart);send({t:'vitals',...v})});
+}catch{}})();
+</script>
+</body>
+</html>
+
+</body></html>

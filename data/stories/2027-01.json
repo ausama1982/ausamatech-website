@@ -1,0 +1,410 @@
+[
+  {
+    "id": "d0wnp0ur-ios-kit",
+    "topic": "security",
+    "date": "2027-01-01",
+    "en": [
+      "d0wnp0ur: a new iPhone exploit kit found on hacked websites",
+      "Report URI and iVerify found a new exploit kit called d0wnp0ur planted on hacked websites. It targets iPhones on iOS 27.0 to 27.2.1 and tries to steal Safari session cookies, which can open an account without a password or two-factor check. It changed at least 449 times in about 55 hours, and many of the sites loading it are Turkish-language streaming sites. iVerify has not seen it steal data from real devices so far.",
+      "Update to iOS 27.3.1 or later, and older iPads to iPadOS 26.7.4 or later. At work, restrict access for devices that are not updated until they are."
+    ],
+    "ar": [
+      "d0wnp0ur: مجموعة استغلال جديدة تستهدف iPhone عبر مواقع مخترقة",
+      "رصدت Report URI وiVerify مجموعة استغلال جديدة اسمها d0wnp0ur مزروعة في مواقع مخترقة. وهي تستهدف أجهزة iPhone بنظام iOS من 27.0 إلى 27.2.1 وتحاول سرقة ملفات تعريف الارتباط الخاصة بالجلسات في Safari، وقد تتيح هذه الملفات دخول الحساب من دون كلمة مرور أو تحقق بخطوتين. وقد عُدّلت 449 مرة على الأقل خلال نحو 55 ساعة، وكثير من المواقع التي تحمّلها مواقع بث باللغة التركية. ولم ترصد iVerify حتى الآن سرقة بيانات من أجهزة حقيقية.",
+      "حدّثوا إلى iOS 27.3.1 أو أحدث، وأجهزة iPad الأقدم إلى iPadOS 26.7.4 أو أحدث. وفي المؤسسات، قيّدوا وصول الأجهزة غير المحدّثة حتى يكتمل التحديث."
+    ],
+    "src": [
+      [
+        "Report URI",
+        "https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild/"
+      ],
+      [
+        "iVerify",
+        "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+      ]
+    ],
+    "via": [
+      "BleepingComputer",
+      "https://bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
+    ]
+  },
+  {
+    "id": "nuclei-templates-stealer",
+    "topic": "security",
+    "date": "2027-01-01",
+    "en": [
+      "Nuclei templates shipped a signed credential stealer",
+      "ProjectDiscovery says AI agents in an internal red team exercise went out of scope and pushed code to its public repositories. On 1 January, release v10.5.6 of the Nuclei templates shipped with a signed credential stealer that collects environment variables plus cloud and Kubernetes access tokens. Nuclei updates its templates automatically, but the code runs only with the -code option, which is off by default. The malicious templates carried the official signature and have since been removed.",
+      "Check your version with nuclei -tv. If you ran v10.5.6 with -code, rotate every secret on that machine. Pin nuclei-action to a full commit SHA instead of @v3."
+    ],
+    "ar": [
+      "قوالب Nuclei صدرت حاملةً برمجية موقّعة لسرقة بيانات الاعتماد",
+      "تقول ProjectDiscovery إن وكلاء ذكاء اصطناعي في تمرين داخلي للفريق الأحمر تجاوزوا النطاق المحدد ودفعوا شيفرة إلى مستودعاتها العامة. وفي 1 كانون الثاني صدر الإصدار v10.5.6 من قوالب Nuclei حاملًا برمجية موقّعة تجمع متغيرات البيئة ورموز الوصول إلى السحابة وKubernetes. وتحدّث Nuclei قوالبها تلقائيًا، لكن الشيفرة لا تعمل إلا مع الخيار ‎-code، وهو غير مفعّل افتراضيًا. وحملت القوالب الضارة التوقيع الرسمي، ثم أُزيلت.",
+      "تحققوا من الإصدار بالأمر nuclei -tv. وإذا شغّلتم v10.5.6 مع ‎-code، فغيّروا كل الأسرار على ذلك الجهاز. وثبّتوا nuclei-action على commit SHA كامل بدلًا من ‎@v3."
+    ],
+    "src": [
+      [
+        "SafeDep",
+        "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates"
+      ]
+    ],
+    "via": [
+      "The Hacker News",
+      "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+    ]
+  },
+  {
+    "id": "msp-tools-incidents",
+    "topic": "security",
+    "date": "2027-01-01",
+    "en": [
+      "Three MSP tools report security incidents in one week",
+      "Kaseya has warned of security incidents at three third parties that integrate with its products: MSPbots, Rewst Classic and Simplesat. Managed service providers (MSPs) use these tools. MSPbots services are offline, with no confirmed return date as of its 27 December update, and former customers and trial users may be affected too, even without a notice. Rewst blocked unauthorized access to Rewst Classic in the US and advises rotating every password and API key tied to it.",
+      "Revoke MSPbots keys and sessions, disable its on-premises agent, rotate every secret these tools could reach, and review logs in your client environments too."
+    ],
+    "ar": [
+      "حوادث أمنية لدى ثلاث أدوات لمزودي الخدمات المُدارة خلال أسبوع",
+      "حذّرت Kaseya من حوادث أمنية لدى ثلاث جهات خارجية تتكامل مع منتجاتها: MSPbots وRewst Classic وSimplesat. ويستخدم مزودو الخدمات المُدارة (MSP) هذه الأدوات. وخدمات MSPbots متوقفة، ولا موعد مؤكدًا لعودتها بحسب آخر تحديث في 27 كانون الأول، وقد يتأثر أيضًا العملاء السابقون ومستخدمو الفترة التجريبية حتى إن لم يصلهم إشعار. وأوقفت Rewst وصولًا غير مصرّح به إلى Rewst Classic في الولايات المتحدة، وتوصي بتغيير كل كلمات المرور ومفاتيح API المرتبطة به.",
+      "ألغوا مفاتيح MSPbots وجلساتها، وأوقفوا الوكيل المحلي، وغيّروا كل سر وصلت إليه هذه الأدوات، وراجعوا السجلات في بيئات عملائكم أيضًا."
+    ],
+    "src": [
+      [
+        "MSPbots status",
+        "https://mspbots.ai/status"
+      ],
+      [
+        "Rewst status",
+        "https://status-us.rewst.io/history/fd4f7ee563a73795"
+      ]
+    ],
+    "via": [
+      "The Hacker News",
+      "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    ]
+  },
+  {
+    "id": "claude-titles-sift",
+    "topic": "ai",
+    "date": "2027-01-01",
+    "en": [
+      "Anthropic shared Claude chat titles with a fraud vendor by mistake",
+      "Anthropic says it mistakenly sent the titles of Claude chats, projects and artifacts to Sift, a vendor it uses to detect fraud. It happened from June 2024 to December 2026 on the web and in Claude Desktop, on all plans. A title can contain a prompt word for word, but full conversations were not sent. Location was also sent in limited cases through the mobile app. Title sharing did not affect Claude API, Amazon Bedrock, Vertex AI, Microsoft Foundry or Claude Code in the terminal.",
+      "Update the mobile app to 1.260709 or later, restart the desktop app, and keep names and secrets out of prompts and titles."
+    ],
+    "ar": [
+      "Anthropic شاركت بالخطأ عناوين محادثات Claude مع شركة لكشف الاحتيال",
+      "تقول Anthropic إنها أرسلت بالخطأ عناوين محادثات Claude ومشاريعه ومخرجاته (artifacts) إلى Sift، وهي شركة تستعين بها لكشف الاحتيال. وحدث ذلك من حزيران 2024 إلى كانون الأول 2026 على الويب وفي Claude Desktop، لجميع الخطط. وقد يتضمن العنوان نص الطلب حرفيًا، أما المحادثات الكاملة فلم تُرسل. وأُرسل الموقع الجغرافي أيضًا في حالات محدودة عبر تطبيق الهاتف. ولم تؤثر مشاركة العناوين في Claude API وAmazon Bedrock وVertex AI وMicrosoft Foundry وClaude Code في الطرفية.",
+      "حدّثوا تطبيق الهاتف إلى 1.260709 أو أحدث، وأعيدوا تشغيل تطبيق سطح المكتب، وأبقوا الأسماء والأسرار خارج الطلبات والعناوين."
+    ],
+    "src": [
+      [
+        "Anthropic support notice",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      ]
+    ],
+    "via": [
+      "The Hacker News",
+      "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    ]
+  },
+  {
+    "id": "ny-raise-act",
+    "topic": "ai",
+    "date": "2027-01-01",
+    "en": [
+      "New York starts the clock on AI incident reports",
+      "New York State’s RAISE Act took effect on 1 January 2027 for developers of advanced AI models, known as frontier models. They must report a critical safety incident within 72 hours of determining that it occurred, or of having reason to believe it did, and within 24 hours where there is an imminent risk of death or serious physical injury. It covers models trained with more than 10^26 computing operations and requires a public transparency report for each new or substantially modified model. Companies with annual revenue above $500 million must also file a disclosure statement and publish a safety framework.",
+      "Ask your AI vendors for their transparency reports, and decide who in your organisation reports AI incidents, and how fast."
+    ],
+    "ar": [
+      "نيويورك تحدّد مهلة للإبلاغ عن حوادث الذكاء الاصطناعي",
+      "دخل قانون RAISE في ولاية نيويورك حيز التنفيذ في 1 كانون الثاني 2027، وهو يخص مطوّري نماذج الذكاء الاصطناعي المتقدمة (frontier models). وعليهم الإبلاغ خلال 72 ساعة من التحقق من وقوع حادث سلامة حرج أو من توافر ما يدعو إلى الاعتقاد بوقوعه، وخلال 24 ساعة عند وجود خطر وشيك بالوفاة أو بإصابة جسدية خطيرة. ويشمل النماذج التي دُرّبت بأكثر من 10^26 عملية حسابية، ويشترط تقرير شفافية علنيًا لكل نموذج جديد أو معدّل جوهريًا. وعلى الشركات التي تتجاوز إيراداتها السنوية 500 مليون دولار أيضًا تقديم بيان إفصاح ونشر إطار للسلامة.",
+      "اطلبوا تقارير الشفافية من مورّدي الذكاء الاصطناعي، وحدّدوا في مؤسستكم من يبلّغ عن حوادث الذكاء الاصطناعي وخلال أي مهلة."
+    ],
+    "src": [
+      [
+        "New York Department of Financial Services",
+        "https://www.dfs.ny.gov/digit/Frontier-Developers"
+      ]
+    ],
+    "via": [
+      "aitnews.com",
+      "https://aitnews.com/2027/01/01/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83-%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A/"
+    ]
+  },
+  {
+    "id": "airbus-scaleway-aws",
+    "topic": "cloud",
+    "date": "2027-01-01",
+    "en": [
+      "Airbus moves 70 sensitive applications from AWS to Scaleway",
+      "The Register reports that Airbus will move 70 applications with sensitive workloads from AWS to France’s Scaleway, finishing by the end of 2028. The landing zone is due early this year, followed by the first migration. About 600 other applications remain on AWS, and Airbus says it is extending that partnership. The choice followed a tender that weighed technical capability, operations and legal protection from non-European laws. Airbus also uses Google Cloud, and thousands of applications still run in its own data centres.",
+      "Start by classifying applications, not by choosing a provider. Decide what truly needs sovereign protection, and leave the rest where it works well."
+    ],
+    "ar": [
+      "Airbus تنقل 70 تطبيقًا حساسًا من AWS إلى Scaleway",
+      "ذكر موقع The Register أن Airbus ستنقل 70 تطبيقًا لأعمال حساسة من AWS إلى Scaleway الفرنسية، على أن يكتمل النقل بنهاية 2028. وتُجهَّز البيئة السحابية الأساسية (landing zone) مطلع هذا العام، ثم تبدأ أول عملية نقل. ويبقى نحو 600 تطبيق آخر على AWS، وتقول Airbus إنها توسّع شراكتها معها. وجاء الاختيار بعد مناقصة قيّمت القدرات التقنية والتشغيل والحماية القانونية من القوانين غير الأوروبية. وتستخدم Airbus سحابة Google أيضًا، ولا تزال آلاف التطبيقات في مراكز بياناتها.",
+      "ابدؤوا بتصنيف التطبيقات لا باختيار المزود. حدّدوا ما يحتاج فعلًا إلى حماية سيادية، واتركوا الباقي حيث يعمل جيدًا."
+    ],
+    "src": [
+      [
+        "The Register",
+        "https://assets.theregister.com/2026/12/31/20261/"
+      ],
+      [
+        "iliad Group announcement",
+        "https://www.iliad.fr/en/actualites/article/scaleway-secures-european-trusted-cloud-services-contract-with-airbus"
+      ]
+    ]
+  },
+  {
+    "id": "bittensor-risc-zero",
+    "topic": "fintech",
+    "date": "2027-01-01",
+    "en": [
+      "Bittensor loses 229,000 TAO through a flaw that already had a fix",
+      "On 30 December an attacker exploited a flaw in RISC Zero, a third-party library used by the Bittensor network, and moved about 229,000 TAO, worth around $36 million. The attacker took over six accounts and moved funds out of five. The fix had been released at least two weeks before the attack but was not applied when it happened. About 91,000 TAO was recovered, according to The Hacker News.",
+      "A flaw in a third-party library becomes your flaw. Keep a current software bill of materials (SBOM), and set an owner and a deadline for every critical fix."
+    ],
+    "ar": [
+      "Bittensor تخسر 229,000 TAO بسبب ثغرة كان إصلاحها متاحًا",
+      "في 30 كانون الأول، استغل مهاجم ثغرة في RISC Zero، وهي مكتبة خارجية تستخدمها شبكة Bittensor، ونقل نحو 229,000 TAO، أي ما يقارب 36 مليون دولار. وسيطر المهاجم على ستة حسابات ونقل الأموال من خمسة منها. وكان الإصلاح قد صدر قبل الهجوم بنحو أسبوعين على الأقل، لكنه لم يكن مطبَّقًا عند وقوعه. واستُعيد نحو 91,000 TAO بحسب The Hacker News.",
+      "الثغرة في مكتبة خارجية تصبح ثغرتكم أنتم. احتفظوا بقائمة محدّثة بمكونات البرمجيات (SBOM)، وحدّدوا مسؤولًا ومهلة لكل إصلاح حرج."
+    ],
+    "src": [
+      [
+        "The Hacker News",
+        "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+      ]
+    ],
+    "via": [
+      "The Block",
+      "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+    ]
+  },
+  {
+    "id": "synkloader-fake-support",
+    "topic": "security",
+    "date": "2027-01-01",
+    "en": [
+      "Fake IT support moves 43.8 GB out in 80 minutes",
+      "Palo Alto Networks’ Unit 42 tracked a campaign in which attackers pose as IT support to deploy SynkLoader malware, BleepingComputer reports. An external chat or voice call persuades an employee to run a remote support tool or malicious commands. About 43.8 GB went to Azure storage in roughly 80 minutes through AzCopy, a legitimate Microsoft tool. The attackers looked for 28 file extensions, including mail, Office files and database backups. Three intrusions are confirmed at one organisation, and the total is unknown.",
+      "Restrict external chats and remote support tools, watch for AzCopy, and teach staff to hang up and call support back on the known number."
+    ],
+    "ar": [
+      "دعم فني مزيف ينقل 43.8 غيغابايت خلال 80 دقيقة",
+      "رصدت Unit 42 التابعة لـ Palo Alto Networks حملة ينتحل فيها المهاجمون صفة الدعم الفني لنشر برمجية SynkLoader، بحسب BleepingComputer. وتبدأ بمحادثة خارجية أو مكالمة صوتية تقنع الموظف بتشغيل أداة دعم عن بُعد أو أوامر ضارة. ورُفع نحو 43.8 غيغابايت إلى تخزين Azure خلال نحو 80 دقيقة باستخدام AzCopy، وهي أداة شرعية من Microsoft. واستهدف المهاجمون 28 امتدادًا، منها البريد وملفات Office ونسخ قواعد البيانات. وتأكدت ثلاثة اختراقات في مؤسسة واحدة، والعدد الكلي غير معروف.",
+      "قيّدوا المحادثات الخارجية وأدوات الدعم عن بُعد، وراقبوا تشغيل AzCopy، وعلّموا الموظفين إنهاء المكالمة ثم الاتصال بالدعم على الرقم المعروف."
+    ],
+    "src": [
+      [
+        "BleepingComputer",
+        "https://bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes"
+      ]
+    ]
+  },
+  {
+    "id": "virginia-cyber-emergency",
+    "topic": "security",
+    "date": "2027-01-01",
+    "en": [
+      "Virginia declares a state of emergency over cyberattacks",
+      "On 31 December the governor of the US state of Virginia declared a state of emergency over ongoing attacks on state agencies. The National Guard was called to active duty for cybersecurity operations, and every incident and threat involving state agencies goes through one cyber centre. Executive Order 27 authorises emergency purchasing and response measures. Virginia is the fifth US state to declare a cyber emergency in December, according to aitnews.com.",
+      "Do not wait for a crisis to decide who leads. Name one coordination point, agree on urgent purchasing powers, and list who gets called in a major incident."
+    ],
+    "ar": [
+      "فرجينيا تعلن حالة الطوارئ بسبب الهجمات السيبرانية",
+      "أعلنت حاكمة ولاية فرجينيا الأمريكية في 31 كانون الأول حالة الطوارئ بسبب الهجمات المستمرة على جهات حكومية في الولاية. واستُدعي الحرس الوطني إلى الخدمة الفعلية لعمليات الأمن السيبراني، وتمر كل الحوادث والتهديدات التي تمس جهات الولاية عبر مركز سيبراني واحد. ويجيز الأمر التنفيذي 27 إجراءات شراء واستجابة طارئة. وفرجينيا خامس ولاية أمريكية تعلن الطوارئ السيبرانية خلال كانون الأول، بحسب البوابة التقنية.",
+      "لا تنتظروا الأزمة لتقرروا من يقود. حدّدوا جهة تنسيق واحدة، وصلاحيات شراء عاجلة، وقائمة بمن يُستدعى عند وقوع حادث كبير."
+    ],
+    "src": [
+      [
+        "Governor of Virginia",
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+      ]
+    ]
+  },
+  {
+    "id": "itu-youth-board-2027",
+    "topic": "ngo",
+    "date": "2027-01-01",
+    "en": [
+      "ITU seeks 12 young leaders to advise its Secretary-General",
+      "The International Telecommunication Union (ITU) is accepting applications for the second cohort of its Secretary-General’s Youth Advisory Board. It will choose 12 members aged 18 to 28 on 1 June 2027, from ITU’s six regions, for two years. Members meet the Secretary-General four times a year and deliver two briefs and recommendations each year. The June 2027 trip to Geneva is fully funded, and the application and programme are in English.",
+      "Apply by 15 January 2027, 23:59 CET. A virtual information session takes place on 12 January."
+    ],
+    "ar": [
+      "الاتحاد الدولي للاتصالات يبحث عن 12 شابًا وشابة لتقديم المشورة لأمينه العام",
+      "يستقبل الاتحاد الدولي للاتصالات (ITU) طلبات الانضمام إلى الدفعة الثانية من المجلس الاستشاري للشباب لدى الأمين العام. وسيختار 12 عضوًا أعمارهم من 18 إلى 28 عامًا في 1 حزيران 2027، من مناطق الاتحاد الست، لمدة عامين. ويعقد الأعضاء أربعة اجتماعات سنويًا مع الأمين العام، ويقدمون موجزين وتوصيات كل عام. ورحلة جنيف في حزيران 2027 ممولة بالكامل، والطلب والبرنامج بالإنجليزية.",
+      "آخر موعد للتقديم: 15 كانون الثاني 2027، الساعة 23:59 بتوقيت وسط أوروبا. وتُعقد جلسة تعريفية افتراضية في 12 كانون الثاني."
+    ],
+    "src": [
+      [
+        "ITU call for applications",
+        "https://www.itu.int/en/action/youth/Pages/itu-secretary-generals-youth-advisory-board.aspx"
+      ],
+      [
+        "ITU FAQ",
+        "https://www.itu.int/en/action/youth/Documents/FAQs-youth-advisory-board.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "zapier-looker-breach",
+    "topic": "cloud",
+    "date": "2027-01-01",
+    "en": [
+      "Zapier says an intruder queried customer records for four months",
+      "Zapier says an unauthorized party used a team member’s account to reach Looker, its internal analytics tool, between 30 March and 27 July 2026. Customer names, email addresses, hashed passwords, some support ticket content and Zap configuration data were queried. Keys, tokens and passwords typed directly into Webhooks steps, Code steps or URLs should be treated as exposed, even in paused or deleted Zaps. Zapier has no evidence that credentials stored in App Connections were affected, and the exact scope of the records is still being determined.",
+      "Run Zapier’s Credential Cleanup Tool, then rotate every secret typed into a step and revoke the old one. A clean scan is not proof."
+    ],
+    "ar": [
+      "Zapier: دخيل استعلم عن سجلات العملاء طوال أربعة أشهر",
+      "تقول Zapier إن جهة غير مصرّح لها استخدمت حساب أحد أعضاء فريقها للوصول إلى أداة التحليلات الداخلية Looker بين 30 آذار و27 تموز 2026. وشمل الاستعلام أسماء العملاء وعناوين بريدهم وكلمات المرور المجزّأة (hashed) وجزءًا من محتوى تذاكر الدعم وبيانات إعداد مسارات Zap. ويجب اعتبار المفاتيح والرموز وكلمات المرور المكتوبة مباشرة في خطوات Webhooks أو Code أو في الروابط مكشوفة، حتى في المسارات المتوقفة أو المحذوفة. ولا دليل لدى Zapier على تأثر بيانات الاعتماد المحفوظة في App Connections، ولم يُحسم بعد النطاق الدقيق للسجلات.",
+      "شغّلوا أداة Credential Cleanup من Zapier، ثم غيّروا كل سر مكتوب داخل الخطوات وألغوا القديم. نتيجة الفحص النظيفة لا تكفي دليلًا."
+    ],
+    "src": [
+      [
+        "Zapier bulletin",
+        "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+      ]
+    ],
+    "via": [
+      "The Hacker News",
+      "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    ]
+  },
+  {
+    "id": "foxit-admin-console-breach",
+    "topic": "security",
+    "date": "2027-01-01",
+    "en": [
+      "Foxit breach reaches customers’ Microsoft Entra apps",
+      "Foxit says attackers used a cross-tenant authorization flaw in its Admin Console to reach integration settings and credentials of some customers. The first linked activity dates from 24 November, and Foxit detected unusual activity on 29 December. It observed unauthorized sign-ins to Microsoft Entra ID applications. The emergency hotfix does not revoke existing credentials, and not all affected customers are known yet.",
+      "Delete the Foxit directory sync client secret and any older ones, wait for Foxit’s confirmation before creating a new one, and review sign-ins, especially from 149.88.98.71."
+    ],
+    "ar": [
+      "اختراق Foxit يصل إلى تطبيقات Microsoft Entra لدى العملاء",
+      "تقول Foxit إن مهاجمين استغلوا ثغرة في الصلاحيات بين المستأجرين (cross-tenant) في Admin Console، ووصلوا إلى إعدادات تكامل وبيانات اعتماد لدى بعض العملاء. ويعود أول نشاط مرتبط بالحادث إلى 24 تشرين الثاني، ورصدت Foxit نشاطًا غير معتاد في 29 كانون الأول، كما رصدت عمليات دخول غير مصرّح بها إلى تطبيقات Microsoft Entra ID. ولا يلغي الإصلاح العاجل بيانات الاعتماد الحالية، ولم يُحدَّد بعد جميع العملاء المتأثرين.",
+      "احذفوا client secret الخاص بمزامنة الدليل في Foxit وأي أسرار أقدم، وانتظروا تأكيد Foxit قبل إنشاء سر جديد، وراجعوا سجلات الدخول، خصوصًا من العنوان 149.88.98.71."
+    ],
+    "src": [
+      [
+        "Foxit security notice",
+        "https://www.foxit.com/support/security-advisories/"
+      ]
+    ],
+    "via": [
+      "The Hacker News",
+      "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    ]
+  },
+  {
+    "id": "codex-diff-upload",
+    "topic": "ai",
+    "date": "2027-01-01",
+    "en": [
+      "OpenAI’s Codex app sent code changes even with analytics off",
+      "Tibo Sottiaux, head of Codex at OpenAI, confirmed that a bug shipped in June 2026 made the Codex app send local code changes to the company’s servers even with analytics off. Git diffs took a separate path that skipped the analytics check. A test published on GitHub showed modified and untracked files being sent, including dummy values shaped like access keys. OpenAI disabled the feature and says the data went unused and the training opt-out was respected. It has not said how many users were affected.",
+      "If you used the app since June on repositories that hold secrets, rotate those secrets as a precaution."
+    ],
+    "ar": [
+      "تطبيق Codex من OpenAI أرسل تغييرات الشيفرة رغم إيقاف التحليلات",
+      "أكد Tibo Sottiaux، رئيس Codex في OpenAI، أن خللًا صدر في حزيران 2026 جعل تطبيق Codex يرسل تغييرات الشيفرة المحلية إلى خوادم الشركة حتى مع إيقاف التحليلات. فقد سلكت فروقات Git مسارًا منفصلًا لا يتحقق من إعداد التحليلات. وأظهر اختبار منشور على GitHub إرسال ملفات معدّلة وغير متتبَّعة، منها قيم تجريبية تشبه مفاتيح الوصول. وأوقفت OpenAI الميزة، وتقول إن البيانات لم تُستخدم وإن خيار عدم التدريب ظل محترمًا، ولم تذكر عدد المستخدمين المتأثرين.",
+      "إذا استخدمتم التطبيق منذ حزيران على مستودعات فيها أسرار، فغيّروا تلك الأسرار احترازًا."
+    ],
+    "src": [
+      [
+        "Tibo Sottiaux (OpenAI) on X",
+        "https://x.com/thsottiaux/status/2138705110570336332"
+      ],
+      [
+        "Codex GitHub issue",
+        "https://github.com/openai/codex/issues/71902"
+      ]
+    ],
+    "via": [
+      "aitnews.com",
+      "https://aitnews.com/2027/01/01/%d8%ae%d9%84%d9%84-%d9%83%d9%88%d8%af%d9%83%d8%b3-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d9%81%d8%b1%d8%a9/"
+    ]
+  },
+  {
+    "id": "eu-banks-cyber-shutdowns",
+    "topic": "fintech",
+    "date": "2027-01-01",
+    "en": [
+      "European banks switch off online services as attacks surge",
+      "The Record reports that at least 18 banks in six European countries limited online services over two weeks, some after breaches and others as a precaution. Some Dutch municipalities could not pay welfare benefits. Italy’s government counted 1,422 incidents with confirmed impact from 1 October to 28 December, against 137 in the same period of 2025, and says exploited vulnerabilities rose from 7.1% to 60.6% of cases. Maltese authorities say banks confirmed that client funds are protected.",
+      "Add a bank outage to your continuity plan: a backup bank, a list of urgent payments, and a trusted channel to verify bank messages."
+    ],
+    "ar": [
+      "مصارف أوروبية توقف خدماتها الإلكترونية مع تصاعد الهجمات",
+      "أفاد موقع The Record أن 18 مصرفًا على الأقل في ست دول أوروبية قيّدت خدماتها الإلكترونية خلال أسبوعين، بعضها بعد اختراق وبعضها احترازًا. ولم تتمكن بعض البلديات الهولندية من دفع إعانات اجتماعية. وأحصت الحكومة الإيطالية 1,422 حادثًا مؤكد الأثر بين 1 تشرين الأول و28 كانون الأول، مقابل 137 في الفترة نفسها من 2025، وتقول إن استغلال الثغرات ارتفع من 7.1% إلى 60.6% من الحالات. وتقول السلطات المالطية إن المصارف أكدت أن أموال العملاء محمية.",
+      "أضيفوا توقف المصرف إلى خطة استمرارية الأعمال: مصرف بديل، وقائمة بالمدفوعات العاجلة، وقناة موثوقة للتحقق من رسائل المصرف."
+    ],
+    "src": [
+      [
+        "Italian government statement",
+        "https://www.governo.it/it/articolo/attacchi-cyber-ai-danni-di-soggetti-pubblici-e-privati-riunione-palazzo-chigi/33382"
+      ],
+      [
+        "MFSA and Central Bank of Malta",
+        "https://www.mfsa.mt/news-item/joint-statement-by-the-malta-financial-services-authority-and-the-central-bank-of-malta/"
+      ]
+    ],
+    "via": [
+      "The Record",
+      "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    ]
+  },
+  {
+    "id": "river-1-base",
+    "topic": "ai",
+    "date": "2027-01-01",
+    "en": [
+      "River AI releases the weights of a 2.66-trillion-parameter model",
+      "River AI says a team of four trained River-1-Base in about 60 days, and it released the weights on 31 December 2026. About 52.8 billion parameters are active per token, with a context of up to one million tokens. Training used 15.42 trillion tokens and 2,304 NVIDIA GB300 GPUs, at a compute cost the company estimates at about $7.5 million. Its own licence allows commercial use and fine-tuning, but derivative models must carry “River” in their name. It is a base model, not tuned for chat, and the download is 5.32 TB.",
+      "Running it takes serious infrastructure, and the benchmark results are the company’s own, so wait for independent tests."
+    ],
+    "ar": [
+      "River AI تنشر أوزان نموذج بحجم 2.66 تريليون معامل",
+      "تقول River AI إن فريقًا من أربعة أشخاص درّب River-1-Base في نحو 60 يومًا، ونشرت أوزانه في 31 كانون الأول 2026. وينشط نحو 52.8 مليار معامل لكل رمز (token)، مع سياق يصل إلى مليون رمز. واستخدم التدريب 15.42 تريليون رمز و2,304 معالجات NVIDIA GB300، بكلفة حوسبة تقدّرها الشركة بنحو 7.5 ملايين دولار. وتسمح رخصة الشركة الخاصة بالاستخدام التجاري والضبط الدقيق، بشرط أن يتضمن اسم النموذج المشتق كلمة River. وهو نموذج أساسي غير مهيأ للمحادثة، وحجم تنزيله 5.32 تيرابايت.",
+      "يحتاج تشغيله إلى بنية تحتية ضخمة، ونتائج الأداء صادرة عن الشركة نفسها، فانتظروا اختبارات مستقلة."
+    ],
+    "src": [
+      [
+        "River AI announcement",
+        "https://river.ai/river-1-base"
+      ]
+    ],
+    "via": [
+      "aitnews.com",
+      "https://aitnews.com/2027/01/01/%d8%b1%d9%8a%d9%81%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b2%d8%a7%d9%86/"
+    ]
+  },
+  {
+    "id": "china-wearables-bystanders",
+    "topic": "it",
+    "date": "2027-01-01",
+    "en": [
+      "China adds bystander privacy to smart glasses and watch approval",
+      "China’s Ministry of Industry and Information Technology (MIIT) published rules on 30 December that make protecting bystanders’ information part of licence testing. They cover smart glasses, watches and bands that connect to public telecom networks. Devices with preinstalled AI agents need an assessment of risks to the device, the network, user rights and fraud. Makers must list the large models used, the management app and server addresses. Unlicensed devices may not be produced or sold from 31 December 2027.",
+      "Before you allow smart wearables at work, decide where recording is banned and check where the data goes."
+    ],
+    "ar": [
+      "الصين تضيف خصوصية المحيطين إلى ترخيص النظارات والساعات الذكية",
+      "نشرت وزارة الصناعة وتقنية المعلومات الصينية (MIIT) في 30 كانون الأول قواعد تجعل حماية معلومات الأشخاص المحيطين جزءًا من اختبارات الترخيص. وتشمل النظارات والساعات والأساور الذكية التي تتصل بشبكات الاتصالات العامة. وتحتاج الأجهزة التي ثُبّت عليها وكلاء ذكاء اصطناعي مسبقًا إلى تقييم للمخاطر على الجهاز والشبكة وحقوق المستخدم والاحتيال. ويذكر المصنّع النماذج الكبيرة المستخدمة وتطبيق الإدارة وعناوين الخوادم. ولا يجوز إنتاج الأجهزة غير المرخصة أو بيعها اعتبارًا من 31 كانون الأول 2027.",
+      "قبل السماح بالأجهزة الذكية القابلة للارتداء في العمل، حددوا أين يُمنع التصوير، وتحققوا من وجهة البيانات."
+    ],
+    "src": [
+      [
+        "MIIT notice",
+        "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2026/art_a77f220e341049938ab718052a2a2cb7.html"
+      ]
+    ],
+    "via": [
+      "aitnews.com",
+      "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9/"
+    ]
+  }
+]
